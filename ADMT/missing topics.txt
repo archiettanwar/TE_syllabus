@@ -1,0 +1,38 @@
+Module 1
+
+Study of query execution plans (EXPLAIN / EXPLAIN PLAN) in MySQL, PostgreSQL, or Oracle.
+Introduction to materialized views and their role in query performance.
+Use of database query profilers for performance analysis.
+
+Module 2
+
+Remote Database access protocol.
+Overview of Advanced Database Models (Mobile databases, Temporal databases, Spatial databases).
+In-depth mechanics of Mandatory Access Control (MAC) and Role-Based Access Control (RBAC).
+Comparison of DAC, MAC, and RBAC with real-world case studies.
+Introduction to GeoJSON and spatial data representation.
+Temporal database applications in banking, healthcare, and auditing systems.
+
+Module 3
+
+Data Allocation in distributed databases (The slide only says "Refer to Link").
+Study of distributed databases in cloud platforms (AWS RDS, Azure SQL, Google Cloud SQL).
+Introduction to distributed consensus concepts (Paxos, Raft - overview level).
+
+Module 4
+
+Fact less Fact Tables.
+Slowly Changing Dimensions (SCD).
+Surrogate keys vs natural/business keys, and handling key changes.
+Bitmap indexes in data warehouses.
+Broad DWH Design Strategies (Top-Down vs Bottom-Up / Inmon vs Kimball).
+
+Module 5
+
+Scheduling and automating ETL jobs.
+Introduction to ELT (Extract, Load, Transform) in cloud data warehouses.
+
+Module 6
+
+CAP theorem case studies for distributed web applications.
+Real-world applications of graph databases in social networks and recommendation systems.
